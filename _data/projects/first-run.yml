@@ -1,0 +1,11 @@
+name: First Run
+desc: A GitHub Action that flags README commands that reference missing npm scripts.
+site: https://github.com/colibamba/first-run
+tags:
+  - javascript
+  - nodejs
+  - github-actions
+  - documentation
+upforgrabs:
+  name: good first issue
+  link: https://github.com/colibamba/first-run/labels/good%20first%20issue
